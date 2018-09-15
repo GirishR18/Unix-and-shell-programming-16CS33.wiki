@@ -1,4 +1,4 @@
-Welcome to the Unix-and-shell-programming-16CS33 wiki!
+## # ## Welcome to the Unix-and-shell-programming-16CS33 wiki!
 
   ##DESCRIPTION OF 'dmesg' COMMAND ALONG ITS OPTIONS 'n','P','r','S','s'
 
