@@ -1,8 +1,8 @@
 ## # ## Welcome to the Unix-and-shell-programming-16CS33 wiki!
 
-  ##DESCRIPTION OF 'dmesg' COMMAND ALONG ITS OPTIONS 'n','P','r','S','s'
+ ###  ##DESCRIPTION OF 'dmesg' COMMAND ALONG ITS OPTIONS 'n','P','r','S','s'
 
-  => dmesg command is used to examine or control the kernel ring buffer.
+###   => dmesg command is used to examine or control the kernel ring buffer.
 
  ### 1) n : Set the level at which the printing of messages is done to the console.
 
